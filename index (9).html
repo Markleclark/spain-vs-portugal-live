@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portugal vs Spain Live Streaming | Watch Free</title>
+<meta name="description" content="Watch Portugal vs Spain live streaming — World Cup 2026 Round of 16. Kick-off times, channels, and where to watch.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg: #0B1220;
+    --bg-soft: #101B2E;
+    --card: #16243B;
+    --line: #223252;
+    --ink: #F3F6FB;
+    --ink-soft: #9FB0C9;
+    --accent: #2ECC71;
+    --accent-dark: #1FA85A;
+    --red: #E8483A;
+    --gold: #F2C230;
+    --radius: 6px;
+    --max: 760px;
+  }
+
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:'Inter', sans-serif;
+    font-size:16px;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    background-image:
+      radial-gradient(circle at 15% 0%, rgba(46,204,113,0.10), transparent 45%),
+      radial-gradient(circle at 85% 15%, rgba(232,72,58,0.10), transparent 40%);
+  }
+
+  a{color:inherit;text-decoration:none;}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 22px;}
+
+  a:focus-visible, button:focus-visible{
+    outline:2px solid var(--accent);
+    outline-offset:3px;
+  }
+
+  h1,h2{font-family:'Fraunces', serif;font-weight:600;margin:0 0 .4em 0;letter-spacing:-0.01em;}
+
+  /* ---------- Header ---------- */
+  header{padding:20px 0;border-bottom:1px solid var(--line);}
+  .header-inner{max-width:var(--max);margin:0 auto;padding:0 22px;display:flex;align-items:center;justify-content:flex-end;}
+  .logo{font-family:'Fraunces', serif;font-weight:600;font-size:1.1rem;}
+  .logo span{color:var(--accent);}
+  .live-pill{
+    display:inline-flex;align-items:center;gap:6px;
+    font-family:'IBM Plex Mono', monospace;font-size:.72rem;text-transform:uppercase;letter-spacing:.06em;
+    color:var(--red);border:1px solid rgba(232,72,58,0.4);background:rgba(232,72,58,0.08);
+    padding:6px 12px;border-radius:100px;
+  }
+  .live-dot{width:7px;height:7px;border-radius:50%;background:var(--red);animation:pulse 1.4s infinite;}
+  @keyframes pulse{0%,100%{opacity:1;}50%{opacity:.35;}}
+
+  /* ---------- Hero ---------- */
+  .hero{padding:48px 0 20px;text-align:center;}
+  .eyebrow{
+    font-family:'IBM Plex Mono', monospace;font-size:.75rem;text-transform:uppercase;letter-spacing:.1em;
+    color:var(--gold);margin-bottom:14px;
+  }
+  .hero h1{font-size:clamp(1.7rem, 5vw, 2.5rem);line-height:1.15;max-width:16ch;margin-left:auto;margin-right:auto;}
+  .hero-sub{color:var(--ink-soft);font-size:1.02rem;max-width:48ch;margin:14px auto 0;}
+
+  .teams-row{
+    display:flex;align-items:center;justify-content:center;gap:22px;
+    margin:26px 0 6px;
+  }
+  .team{display:flex;flex-direction:column;align-items:center;gap:8px;width:110px;}
+  .team-badge{
+    width:64px;height:64px;border-radius:50%;
+    display:flex;align-items:center;justify-content:center;
+    font-family:'Fraunces', serif;font-weight:700;font-size:1.3rem;
+    border:2px solid var(--line);background:var(--card);
+  }
+  .badge-por{color:var(--red);}
+  .badge-esp{color:var(--gold);}
+  .team-name{font-size:.85rem;color:var(--ink-soft);font-weight:600;}
+  .vs{font-family:'IBM Plex Mono', monospace;color:var(--ink-soft);font-size:.9rem;}
+
+  .kickoff-note{
+    font-family:'IBM Plex Mono', monospace;font-size:.8rem;color:var(--ink-soft);margin-top:6px;
+  }
+
+  /* ---------- Signature element: mock video player ---------- */
+  .player-wrap{margin:32px 0 8px;}
+  .player{
+    position:relative;
+    aspect-ratio:16/9;
+    border-radius:12px;
+    overflow:hidden;
+    background:
+      linear-gradient(180deg, rgba(11,18,32,0.15), rgba(11,18,32,0.65)),
+      repeating-linear-gradient(90deg, #1a2c22 0 60px, #1c3125 60px 120px);
+    border:1px solid var(--line);
+    box-shadow:0 20px 60px rgba(0,0,0,0.45);
+    display:block;
+  }
+  .pitch-lines{
+    position:absolute;inset:0;
+    background-image:
+      linear-gradient(rgba(255,255,255,0.06) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,0.06) 1px, transparent 1px);
+    background-size:100% 50%, 12.5% 100%;
+  }
+  .center-circle{
+    position:absolute;top:50%;left:50%;
+    width:22%;aspect-ratio:1;
+    border:1.5px solid rgba(255,255,255,0.15);
+    border-radius:50%;
+    transform:translate(-50%,-50%);
+  }
+  .player-badge{
+    position:absolute;top:14px;left:14px;
+    display:flex;align-items:center;gap:6px;
+    background:rgba(11,18,32,0.7);
+    padding:6px 11px;border-radius:100px;
+    font-family:'IBM Plex Mono', monospace;font-size:.68rem;
+    color:var(--red);letter-spacing:.05em;
+    border:1px solid rgba(232,72,58,0.35);
+  }
+  .player-quality{
+    position:absolute;top:14px;right:14px;
+    background:rgba(11,18,32,0.7);
+    padding:5px 10px;border-radius:4px;
+    font-family:'IBM Plex Mono', monospace;font-size:.68rem;
+    color:var(--ink-soft);
+    border:1px solid var(--line);
+  }
+  .play-btn{
+    position:absolute;top:50%;left:50%;
+    transform:translate(-50%,-50%);
+    width:88px;height:88px;
+    border-radius:50%;
+    background:var(--accent);
+    display:flex;align-items:center;justify-content:center;
+    box-shadow:0 0 0 0 rgba(46,204,113,0.5);
+    animation:ring 2.2s infinite;
+    transition:transform .15s ease, background .15s ease;
+    cursor:pointer;
+  }
+  .play-btn:hover{background:var(--accent-dark);transform:translate(-50%,-50%) scale(1.06);}
+  .play-btn svg{margin-left:5px;}
+  @keyframes ring{
+    0%{box-shadow:0 0 0 0 rgba(46,204,113,0.45);}
+    70%{box-shadow:0 0 0 22px rgba(46,204,113,0);}
+    100%{box-shadow:0 0 0 0 rgba(46,204,113,0);}
+  }
+  .player-footer-bar{
+    position:absolute;bottom:0;left:0;right:0;
+    height:5px;background:rgba(255,255,255,0.12);
+  }
+  .player-footer-bar::after{
+    content:'';position:absolute;left:0;top:0;bottom:0;width:38%;
+    background:var(--accent);
+  }
+  .player-caption{
+    text-align:center;font-family:'IBM Plex Mono', monospace;font-size:.75rem;color:var(--ink-soft);
+    margin-top:12px;
+  }
+
+  /* ---------- CTA button below player ---------- */
+  .btn-primary{
+    display:inline-flex;align-items:center;gap:10px;
+    background:var(--accent);color:#06170D;text-decoration:none;font-weight:700;font-size:1.02rem;
+    padding:16px 30px;border-radius:var(--radius);
+    transition:background .15s ease, transform .1s ease;
+    margin-top:22px;
+  }
+  .btn-primary:hover{background:var(--accent-dark);}
+  .btn-primary:active{transform:translateY(1px);}
+  .btn-primary svg{transition:transform .15s ease;}
+  .btn-primary:hover svg{transform:translateX(3px);}
+  .btn-note{font-family:'IBM Plex Mono', monospace;font-size:.75rem;color:var(--ink-soft);margin-top:10px;}
+
+  /* ---------- Info sections ---------- */
+  section{padding:44px 0;}
+  .section-alt{background:var(--bg-soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  section h2{font-size:clamp(1.3rem, 3vw, 1.6rem);text-align:center;}
+  .lede{color:var(--ink-soft);max-width:56ch;margin:8px auto 0;text-align:center;font-size:.96rem;}
+
+  .info-grid{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:28px;
+  }
+  .info-card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:18px 16px;text-align:center;
+  }
+  .info-card .label{
+    font-family:'IBM Plex Mono', monospace;font-size:.68rem;text-transform:uppercase;letter-spacing:.06em;
+    color:var(--gold);margin-bottom:8px;display:block;
+  }
+  .info-card .value{font-size:1.02rem;font-weight:600;}
+  .info-card .sub{font-size:.82rem;color:var(--ink-soft);margin-top:4px;}
+
+  .channels-table{width:100%;border-collapse:collapse;margin-top:24px;font-size:.92rem;}
+  .channels-table th,.channels-table td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);}
+  .channels-table th{
+    font-family:'IBM Plex Mono', monospace;font-size:.68rem;text-transform:uppercase;letter-spacing:.05em;
+    color:var(--ink-soft);font-weight:500;
+  }
+
+  .cta-band{
+    text-align:center;background:var(--card);border:1px solid var(--line);border-radius:12px;
+    padding:40px 28px;margin-top:8px;
+  }
+  .cta-band h2{margin-bottom:8px;}
+  .cta-band p{color:var(--ink-soft);max-width:46ch;margin:0 auto 22px;}
+
+  footer{border-top:1px solid var(--line);padding:28px 0 36px;font-size:.85rem;color:var(--ink-soft);}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:10px 20px;justify-content:space-between;align-items:center;}
+  footer a{color:var(--ink-soft);}
+  footer a:hover{color:var(--ink);}
+
+  @media (max-width:640px){
+    .info-grid{grid-template-columns:1fr;}
+    .teams-row{gap:14px;}
+    .team{width:90px;}
+    .team-badge{width:52px;height:52px;font-size:1.05rem;}
+    .play-btn{width:70px;height:70px;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <span class="live-pill"><span class="live-dot"></span> Live Now</span>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <span class="eyebrow">World Cup 2026 · Round of 16</span>
+      <h1>Portugal vs Spain — Watch Live</h1>
+      <p class="hero-sub">Catch every minute of the Iberian derby live. Tap play below to start streaming.</p>
+
+      <div class="teams-row">
+        <div class="team">
+          <div class="team-badge badge-por">POR</div>
+          <span class="team-name">Portugal</span>
+        </div>
+        <span class="vs">VS</span>
+        <div class="team">
+          <div class="team-badge badge-esp">ESP</div>
+          <span class="team-name">Spain</span>
+        </div>
+      </div>
+      <div class="kickoff-note">Monday, July 6 · 3:00 PM ET · AT&amp;T Stadium, Arlington</div>
+
+      <!-- SIGNATURE ELEMENT: mock stream player -->
+      <div class="player-wrap">
+        <a class="player" href="https://www.yacinegeeks.com" target="_blank" rel="noopener" aria-label="Play live stream">
+          <div class="pitch-lines"></div>
+          <div class="center-circle"></div>
+          <span class="player-badge"><span class="live-dot"></span> LIVE</span>
+          <span class="player-quality">HD</span>
+          <span class="play-btn" aria-hidden="true">
+            <svg width="30" height="30" viewBox="0 0 24 24" fill="none"><path d="M6 4L20 12L6 20V4Z" fill="#06170D"/></svg>
+          </span>
+          <span class="player-footer-bar"></span>
+        </a>
+        <p class="player-caption">Tap the play button to start watching live</p>
+      </div>
+
+      <a class="btn-primary" href="https://www.yacinegeeks.com" target="_blank" rel="noopener">
+        Watch Live
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <p class="btn-note">Free · No signup required · Opens in a new tab</p>
+    </div>
+  </section>
+
+  <!-- MATCH INFO -->
+  <section class="section-alt">
+    <div class="wrap">
+      <h2>Match Information</h2>
+      <p class="lede">Everything you need to know before kick-off.</p>
+
+      <div class="info-grid">
+        <div class="info-card">
+          <span class="label">Competition</span>
+          <div class="value">World Cup 2026</div>
+          <div class="sub">Round of 16</div>
+        </div>
+        <div class="info-card">
+          <span class="label">Venue</span>
+          <div class="value">AT&amp;T Stadium</div>
+          <div class="sub">Arlington, Texas</div>
+        </div>
+        <div class="info-card">
+          <span class="label">Kick-off</span>
+          <div class="value">3:00 PM ET</div>
+          <div class="sub">8:00 PM UK / 12:30 AM IST</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BROADCAST INFO -->
+  <section>
+    <div class="wrap">
+      <h2>Official Broadcasters by Region</h2>
+      <p class="lede">For official regional TV coverage alongside the live stream above.</p>
+
+      <table class="channels-table">
+        <thead>
+          <tr><th>Country</th><th>TV Channel</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>USA</td><td>FOX, FS1, Telemundo</td></tr>
+          <tr><td>UK</td><td>BBC One</td></tr>
+          <tr><td>India</td><td>Zee5</td></tr>
+          <tr><td>Australia</td><td>SBS</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section-alt">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2>Ready to Watch?</h2>
+        <p>Tap below to catch the match live, no delay, no hassle.</p>
+        <a class="btn-primary" href="https://www.yacinegeeks.com" target="_blank" rel="noopener">
+          Go to Live Stream
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 All rights reserved.</span>
+    <nav>
+      <a href="https://www.yacinegeeks.com" target="_blank" rel="noopener">Visit Site</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>
